@@ -1,0 +1,43 @@
+# Node modules (already covered per-folder, but keep global too)
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+server/dist/
+client/dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files (keep private)
+.env
+*.local
+server/.env
+client/.env
+
+# Config (don’t commit secrets)
+server/config/
+
+# Uploaded files (if you’re storing user uploads locally)
+uploads/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
